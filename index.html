@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio html</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" alt="logo" class="logo">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portofolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX designer</p>
+                <h1>Hi, I'm  <span>Kevin</span><br/> from Australia</h1>
+            </div>
+        </div>
+    </div>
+
+    <!--About-->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1>About me</h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eveniet nesciunt quidem amet rem tempore delectus id reprehenderit quibusdam animi, assumenda labore sapiente autem qui, voluptatibus deleniti nisi, quam officiis nulla recusandae sint perspiciatis earum quaerat.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                        <p class="tab-links" onclick="openTab('experience')">Experience</p>
+                        <p class="tab-links" onclick="openTab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing web/app interfaces</li>
+                            <li><span>Web Development</span><br>Development web interfaces</li>
+                            <li><span>App Develoment</span><br>Building Android/iOs app</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2021 - Current</span><br>UI/UX Design training at ET institute</li>
+                        <li><span>2017 - 2019 </span><br>Team lead - Start up LLC.</li>
+                        <li><span>2016 - 2017 </span><br>Intership at eKart eCommerce</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2010 - 2011</span><br>First year at Estiim'</li>
+                        <li><span>2012 - 2013</span><br>Second year at Estiim'</li>
+                        <li><span>2014 - 2015</span><br>Third year at Estiim'</li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--SERVICES-->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My services</h1>
+            <div class="services-list">
+                <div>
+                    <h2>Web design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate voluptatum, commodi molestiae sapiente dicta temporibus...</p>
+                    <a href="#">Read more</a>
+                </div>
+                <div>
+                    <h2>Web dev</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate voluptatum, commodi molestiae sapiente dicta temporibus...</p>
+                    <a href="#">Read more</a>
+                </div>
+                <div>
+                    <h2>App mobile</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate voluptatum, commodi molestiae sapiente dicta temporibus...</p>
+                    <a href="#">Read more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--PORTFOLIO-->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My works</h1>
+            <div class="work-list">
+                <div class="work">
+                   <img src="images/work-1.png" alt=""> 
+                   <div class="layer">
+                    <h3>Social media App</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur nesciunt harum deserunt odio culpa? </p>
+                   </div>
+                </div>
+                <div class="work">
+                   <img src="images/work-2.png" alt="">
+                   <div class="layer">
+                    <h3>Music App</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur nesciunt harum deserunt odio culpa? </p>
+                   </div> 
+                </div>
+                <div class="work">
+                   <img src="images/work-3.png" alt=""> 
+                   <div class="layer">
+                    <h3>Online Shop App</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur nesciunt harum deserunt odio culpa? </p>
+                   </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See work</a>
+        </div>
+    </div>
+
+    <!--CONTACTFORM-->
+    <div id="contact">
+        <div class="container">
+            <div class="contact-left">
+                <h1>Contact me</h1>
+                <p>contact@contact.com</p>
+                <p>+261 34 25 269 78</p>
+            </div>
+            <div class="contact-right">
+                <form action="">
+                    <input type="text" name="name" placeholder="Your name...">
+                    <input type="email" name="email" placeholder="Email">
+                    <textarea name="message" id="" row="10"></textarea>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    
+
+</body>
+</html>
